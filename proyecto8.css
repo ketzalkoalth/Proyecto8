@@ -1,0 +1,79 @@
+/* Estilos generales */
+body {
+    margin: 0;
+    padding: 20px;
+    font-family: sans-serif;
+    background-color: #f4f4f4;
+}
+
+/* Contenedor principal de la cuadrícula */
+.grid-container {
+    display: grid;
+    /* Define 3 columnas de igual ancho y alto mínimo para las filas */
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: minmax(300px, auto) minmax(300px, auto); 
+    gap: 15px; /* Espacio entre los elementos */
+    max-width: 1200px;
+    margin: 0 auto; /* Centrar el contenedor */
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+/* Estilo para todos los elementos de la cuadrícula */
+.grid-item {
+    background-size: cover;
+    background-position: center;
+    border-radius: 8px;
+    overflow: hidden;
+    min-height: 250px;
+}
+
+/* --- Posicionamiento de los elementos en el Grid (Diseño de Maqueta) --- */
+
+/* 1. Playa con niebla (Arriba Izquierda) */
+.item-1 {
+    /* Ocupa la posición por defecto: Columna 1, Fila 1 */
+    grid-column: 1;
+    grid-row: 1;
+    background-image: url('https://thumbs.dreamstime.com/b/playa-rocosa-con-arena-negra-y-olas-del-océano-bajo-un-cielo-azul-claro-352239885.jpg'); /* URL de la imagen */
+}
+
+/* 2. Mesa con comida (Arriba Centro) */
+.item-2 {
+    /* Ocupa Columna 2, Fila 1 */
+    grid-column: 2;
+    grid-row: 1;
+    background-image: url('https://thumbs.dreamstime.com/b/acogedor-diseño-de-sala-estar-con-paredes-color-terracota-sofá-blanco-una-mesa-baja-madera-almohadas-naranjas-gran-arte-redonda-385701203.jpg'); /* URL de la imagen */
+}
+
+/* 3. Apartamentos (Arriba Derecha) */
+.item-3 {
+    /* Ocupa Columna 3, Fila 1 */
+    grid-column: 3;
+    grid-row: 1;
+    background-image: url('https://plus.unsplash.com/premium_photo-1697537045537-437eb061e8db?fm=jpg&q=60&w=3000&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1yZWxhdGVkfDE1fHx8ZW58MHx8fHx8'); /* URL de la imagen */
+}
+
+/* 4. Sala de estar moderna (Abajo Izquierda) */
+.item-4 {
+    /* Ocupa Columna 1, Fila 2 */
+    grid-column: 1;
+    grid-row: 2;
+    background-image: url('https://thumbs.dreamstime.com/b/exterior-de-entrada-una-casa-con-puerta-roja-y-ladrillos-la-izquierda-través-los-arbustos-hay-un-panel-cristal-abovedado-234092844.jpg'); /* URL de la imagen */
+}
+
+/* 5. Edificio con puerta roja (Centro Vertical) */
+.item-5 {
+    /* Ocupa Columna 2, Fila 2 */
+    grid-column: 2;
+    grid-row: 2;
+    background-image: url('https://images.unsplash.com/photo-1681636018779-d43bfd36e212?fm=jpg&q=60&w=3000&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D'); /* URL de la imagen */
+}
+
+/* 6. Playa desde colina (Abajo Derecha) */
+.item-6 {
+    /* Ocupa Columna 3, Fila 2 */
+    grid-column: 3;
+    grid-row: 2;
+    background-image: url('https://thumbs.dreamstime.com/b/vistas-la-playa-y-las-montañas-desde-una-colina-amplia-vista-cima-de-que-domina-hermosa-bahía-tropical-con-agua-azul-clara-389713758.jpg'); /* URL de la imagen */
+}
+
